@@ -17,10 +17,8 @@ Fly through a dynamically generated cave and find the exit at the top. Avoid the
 [App Store Link](https://apps.apple.com/us/app/id1554379441)<br>
 
 ### Letter Wizard
-
-<img src="https://github.com/lesbird/lesbird.github.io/blob/master/Screenshots/letterwizard.png" style="height:100px;width:100px;">
-
-A word game like Bookworm, the classic PopCap game.
+![Letter Wizard](https://github.com/lesbird/lesbird.github.io/blob/master/Screenshots/letterwizard.png)
+A word game that plays like the classic PopCap game called Bookworm.
 
 [App Store Link](https://apps.apple.com/us/app/id1526953513)
 
